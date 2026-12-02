@@ -1,8 +1,5 @@
 # Ocarina of Time Remake – Native PC Port
 
-\<p align="center">   \<strong>A native PC port of Ocarina of Time Remake\</strong>   \<br>   Developed by \<strong>suba_v\</strong> \</p>
-
-\<p align="center">   ![Platform]\([https://img.shields.io/badge/Platform-Windows-blue](https://img.shields.io/badge/Platform-Windows-blue))   ![Status]\([https://img.shields.io/badge/Status-Beta-orange](https://img.shields.io/badge/Status-Beta-orange))   ![Language]\([https://img.shields.io/badge/Language-C%2FC%2B%2B-blue](https://img.shields.io/badge/Language-C%2FC%2B%2B-blue))   ![Developer]\([https://img.shields.io/badge/Developer-suba__v-purple](https://img.shields.io/badge/Developer-suba__v-purple)) \</p>
 
 > **No game files are included in this repository or its releases.**
 > You must provide the game files yourself.
