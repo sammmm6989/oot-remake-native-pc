@@ -5,6 +5,7 @@
 > You must provide the game files yourself.
 >
 > This is an independent fan project. It is not affiliated with, endorsed by, or sponsored by Nintendo.
+> ⚠️⚠️⚠️⚠️REALEASE 24/12/2026⚠️⚠️⚠️⚠️
 
 ---
 
